@@ -141,7 +141,7 @@ $database   = "perpustakaan";
 http://localhost/RakBuku/
 ```
 
-![image Alt](image_url)
+![image Alt](https://github.com/RafifMahardikaPutra/RakBuku/blob/main/RakBuku%20Dashboard.png?raw=true)
 
 Selesai — halaman beranda akan menampilkan statistik dari data yang sudah diimpor.
 
@@ -210,17 +210,3 @@ RakBuku/
 | Perubahan CSS tidak muncul | Lakukan *hard refresh* (`Ctrl + F5`) untuk membersihkan cache browser. |
 
 ---
-
-## Catatan Keamanan
-
-- Kredensial database ada di `koneksi.php` dan **tidak boleh** di-commit ke repository publik.
-- Untuk penggunaan di jaringan publik/produksi, tambahkan: otentikasi login (*session*),
-  CSRF token pada setiap form, HTTPS, serta pembatasan hak akses per peran.
-- Saat ini seluruh proses bersifat terbuka (tanpa login) karena ditujukan untuk
-  kebutuhan praktikum/pembelajaran.
-
----
-
-## Lisensi
-
-Bebas digunakan untuk keperluan pendidikan dan pengembangan selanjutnya.
